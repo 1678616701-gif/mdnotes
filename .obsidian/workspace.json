@@ -1,0 +1,319 @@
+{
+  "main": {
+    "id": "b1d75b6fdd2a3c7b",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce6ae61a49c71f84",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3f810a33921bb417",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "学习内容笔记.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "学习内容笔记"
+            }
+          },
+          {
+            "id": "118f5bb10d300809",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Wailmote-使用手册"
+            }
+          },
+          {
+            "id": "83fbd7d90a7c04b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "集合通信实验.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "集合通信实验"
+            }
+          },
+          {
+            "id": "90cc0152f2795170",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GPU消费进度反馈与多路径发送调度研究"
+            }
+          },
+          {
+            "id": "fbfb65e918c62427",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "简单实验.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "简单实验"
+            }
+          },
+          {
+            "id": "4fee4fa22903388e",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-15 19.23.13.excalidraw.md"
+              },
+              "icon": "lucide-ghost",
+              "title": "excalidraw"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7bf343f0d3985874",
+    "type": "split",
+    "children": [
+      {
+        "id": "28995fe514de9d0a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ad69597823929b24",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "9993839070ae6aaf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "fa57ad4e2dad0586",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b60ac487e06d0557",
+    "type": "split",
+    "children": [
+      {
+        "id": "dd6ede4030064235",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a378dc2c881e7511",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AlapServe.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "640280c7674a2244",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "集合通信实验.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "3b29b6e9f4ae5841",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1b300f24afe282bf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "882cdda9b35bb897",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "集合通信实验.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "7a949271cc9b00f7",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "7a949271cc9b00f7",
+  "lastOpenFiles": [
+    "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
+    "简单实验.md",
+    "Excalidraw/Drawing 2026-12-15 19.23.13.excalidraw.md",
+    "file:D:/Codex/工作/a100-pd4/results/ringtree-1215-01/report.md",
+    "file:D:/Codex/工作/a100-pd4/实验一-Ring与Tree对比.md",
+    "未命名.base",
+    "Pasted image 20261215144336.png",
+    "集合通信实验.md",
+    "file:C:/Users/徐文杰/Desktop/实验/P_D分离通信优化.md",
+    "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
+    "Pasted image 20261215140504.png",
+    "CONGA  拥塞感知负载均衡.md",
+    "Pasted image 20261211103137.png",
+    "Pasted image 20261208143202 2.png",
+    "Pasted image 20261208143202 1.png",
+    "Pasted image 20261208143202.png",
+    "file:C:/Users/徐文杰/Desktop/Meta_RoCE_论文/Meta_RoCE_论文.md",
+    "file:C:/Users/徐文杰/Desktop/人体活动识别_实验代码与结果/har_project/README.md",
+    "file:C:/Users/徐文杰/Downloads/P_D分离通信优化_三轮实验汇报_截至第三轮G.md",
+    "关于集合通信负载的网络优化方法.md",
+    "file:C:/Users/徐文杰/Desktop/论文/Meta_RoCE_分布式AI训练网络_论文精读.md",
+    "file:C:/Users/徐文杰/Desktop/Meta_RoCE_论文/Meta_RoCE_论文逐节精读_原图版.md",
+    "file:C:/Users/徐文杰/Desktop/Meta_RoCE_论文.md",
+    "file:C:/Users/徐文杰/Desktop/论文/Meta_RoCE_论文.md",
+    "photo/Pasted image 20261208143202.png",
+    "file:C:/Users/徐文杰/Desktop/论文/Alibaba_Stellar_RDMA论文精读笔记.md",
+    "学习内容笔记.md",
+    "file:C:/Users/徐文杰/Desktop/Llama2_13B_PD四卡通信实验_完整分析报告.md",
+    "file:C:/Users/徐文杰/Desktop/第三轮实验方案_通信负载感知的KV发送调度.md",
+    "file:D:/Codex/2026-12-10/referenced-chatgpt-conversation-this-is-an/outputs/Llama2-13B_四卡PD通信优化_第二轮实验报告.md",
+    "file:D:/Codex/工作/A100-NCCL-实验方案.md",
+    "file:C:/Users/徐文杰/Desktop/论文/PERFORMANCE.md",
+    "photo/Pasted image 20261209170120.png",
+    "file:D:/Codex/工作/a100-pd4/results/network-20261207T062906-hoq3nhxq/report.md",
+    "photo/Pasted image 20261208150359.png",
+    "photo/Pasted image 20261208150307.png",
+    "未命名 1.base",
+    "未命名.canvas",
+    "photo",
+    "新建文件夹",
+    "AlpaServe/Li 等 - 2023 - AlpaServe Statistical Multiplexing with Model Parallelism for Deep Learning Serving.pdf",
+    "AlpaServe",
+    "未命名 1.canvas",
+    "Excalidraw"
+  ]
+}
