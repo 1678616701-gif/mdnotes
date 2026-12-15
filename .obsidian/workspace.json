@@ -90,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "集合通信实验.md",
+                "file": "简单实验.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -230,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "集合通信实验.md",
+                "file": "简单实验.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -269,8 +269,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7a949271cc9b00f7",
+  "active": "fbfb65e918c62427",
   "lastOpenFiles": [
+    "集合通信实验.md",
     "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
     "简单实验.md",
     "Excalidraw/Drawing 2026-12-15 19.23.13.excalidraw.md",
@@ -278,7 +279,6 @@
     "file:D:/Codex/工作/a100-pd4/实验一-Ring与Tree对比.md",
     "未命名.base",
     "Pasted image 20261215144336.png",
-    "集合通信实验.md",
     "file:C:/Users/徐文杰/Desktop/实验/P_D分离通信优化.md",
     "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
     "Pasted image 20261215140504.png",
