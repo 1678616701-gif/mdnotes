@@ -1,0 +1,20 @@
+# Obsidian 窗口布局与缓存
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# 插件本地配置
+.obsidian/plugins/*/data.json
+
+# 回收站
+.trash/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 敏感信息
+.env
+.env.*
+*.pem
+*.key
