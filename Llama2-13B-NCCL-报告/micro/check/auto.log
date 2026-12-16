@@ -1,0 +1,788 @@
+# nccl-tests version 2.22.0 (unknown) nccl-headers=23007 nccl-library=23007
+# Collective test starting: all_reduce_perf
+# nThread 1 nGpus 4 minBytes 10240 maxBytes 41943040 step: 2(factor) warmup iters: 1 iters: 2 agg iters: 1 validation: 1 graph: 0 unalign: 0
+#
+# Using devices
+#  Rank  0 Group  0 Pid 2357304 on xuwenjie-server-04 device  0 [0000:27:00] NVIDIA A100-SXM4-80GB
+#  Rank  1 Group  0 Pid 2357304 on xuwenjie-server-04 device  1 [0000:2a:00] NVIDIA A100-SXM4-80GB
+#  Rank  2 Group  0 Pid 2357304 on xuwenjie-server-04 device  2 [0000:51:00] NVIDIA A100-SXM4-80GB
+#  Rank  3 Group  0 Pid 2357304 on xuwenjie-server-04 device  3 [0000:57:00] NVIDIA A100-SXM4-80GB
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+xuwenjie-server-04:2357304:2357306 [0] NCCL INFO Socket handshake magic 0x564ab9f2fc4b9d6c (built-in default)
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO cudaDriverVersion 13020
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO Comm config nvlinkCentricSched set to 1
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO Comm config graphUsageMode set to 0
+xuwenjie-server-04:2357304:2357304 [1] NCCL INFO Comm config nvlinkCentricSched set to 1
+xuwenjie-server-04:2357304:2357304 [1] NCCL INFO Comm config graphUsageMode set to 0
+xuwenjie-server-04:2357304:2357304 [2] NCCL INFO Comm config nvlinkCentricSched set to 1
+xuwenjie-server-04:2357304:2357304 [2] NCCL INFO Comm config graphUsageMode set to 0
+xuwenjie-server-04:2357304:2357304 [3] NCCL INFO Comm config nvlinkCentricSched set to 1
+xuwenjie-server-04:2357304:2357304 [3] NCCL INFO Comm config graphUsageMode set to 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Count not open libibverbs.so
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Count not open libibverbs.so.1
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO transport/net_ib/init.cc:526 (ncclIbInit) -> 3
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Failed to initialize NET plugin IB
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO NET/Socket : Using [0]eth0:10.87.37.139<0>
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Initialized NET plugin Socket
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Assigned NET plugin Socket to comm
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Initialized NET plugin Socket
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Assigned NET plugin Socket to comm
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Initialized NET plugin Socket
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Assigned NET plugin Socket to comm
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+
+[2026-12-16 09:21:32] xuwenjie-server-04:2357304:2357315 [3] misc/ibvwrap.cc:185 (wrap_ibv_alloc_pd) NCCL WARN lib wrapper not initialized.
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO transport/net_ib/gdr.cc:55 (ibDmaBufSupportInitOnce) -> 3
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Using network Socket
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Using network Socket
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Using network Socket
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Initialized NET plugin Socket
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Assigned NET plugin Socket to comm
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Using network Socket
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x5da27c7329b0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 57000 commId 0xdf2416e3f6e2c579 - Init START
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0x5da27c60a040 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 51000 commId 0xdf2416e3f6e2c579 - Init START
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x5da27c3b8d50 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 27000 commId 0xdf2416e3f6e2c579 - Init START
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x5da27c4e16d0 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 2a000 commId 0xdf2416e3f6e2c579 - Init START
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO RAS client listening socket at ::1<28028>
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO TOPO/NET : Importing network plugins to topology
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO ncclTopoPopulateNics : Filled eth0 in topo with pciPath=(null) net=1 gin=(null) rma=(null) keep=1 coll=(null) rail=-1 plane=-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO TOPO/NET : Importing network plugins to topology
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ncclTopoPopulateNics : Filled eth0 in topo with pciPath=(null) net=1 gin=(null) rma=(null) keep=1 coll=(null) rail=-1 plane=-1
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO TOPO/NET : Importing network plugins to topology
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ncclTopoPopulateNics : Filled eth0 in topo with pciPath=(null) net=1 gin=(null) rma=(null) keep=1 coll=(null) rail=-1 plane=-1
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO TOPO/NET : Importing network plugins to topology
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO ncclTopoPopulateNics : Filled eth0 in topo with pciPath=(null) net=1 gin=(null) rma=(null) keep=1 coll=(null) rail=-1 plane=-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO === System : maxBw 240.0 totalBw 240.0 ===
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO CPU/0-0 (1/1/2)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO + PCI[5000.0] - NIC/0-0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                 + NET[1.2] - NET/0-0 (0/0/0/1.250000)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO + PCI[24.0] - PCI/0-21000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO               + PCI[24.0] - PCI/0-25000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                             + PCI[24.0] - DEV/0-27000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + LOC[5000.0] - GPU/0-27000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO               + PCI[24.0] - PCI/0-28000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                             + PCI[24.0] - DEV/0-2a000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + LOC[5000.0] - GPU/0-2a000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO + PCI[24.0] - PCI/0-4b000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO               + PCI[24.0] - PCI/0-4f000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                             + PCI[24.0] - DEV/0-51000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + LOC[5000.0] - GPU/0-51000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO               + PCI[24.0] - PCI/0-55000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                             + PCI[24.0] - DEV/0-57000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + LOC[5000.0] - GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO ==========================================
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO GPU/0-27000 :GPU/0-27000 (0/5000.0/LOC) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (1/5000.0/LOC) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO GPU/0-2a000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (0/5000.0/LOC) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (1/5000.0/LOC) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO GPU/0-51000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (0/5000.0/LOC) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (1/5000.0/LOC) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO GPU/0-57000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (0/5000.0/LOC) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (1/5000.0/LOC) 
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO NET/0-0 :GPU/0-27000 (6/1.2/PHB) GPU/0-2a000 (6/1.2/PHB) GPU/0-51000 (6/1.2/PHB) GPU/0-57000 (6/1.2/PHB) CPU/0-0 (2/1.2/PHB) NET/0-0 (0/5000.0/LOC) DEV/0-27000 (5/1.2/PHB) DEV/0-2a000 (5/1.2/PHB) DEV/0-51000 (5/1.2/PHB) DEV/0-57000 (5/1.2/PHB) 
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 6,12,56,59,77. (GPU affinity = 0-27,56-83 ; CPU affinity = 6,12,50,56,59,77,89,111).
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO NVLS multicast support is not available on dev 1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Pattern 4, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Pattern 1, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Rank 1: 1 Net devices
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Rank 1: 0 CollNet devices
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO === System : maxBw 240.0 totalBw 240.0 ===
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO CPU/0-0 (1/1/2)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO + PCI[5000.0] - NIC/0-0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                 + NET[1.2] - NET/0-0 (0/0/0/1.250000)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO + PCI[24.0] - PCI/0-21000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO               + PCI[24.0] - PCI/0-25000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                             + PCI[24.0] - DEV/0-27000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + LOC[5000.0] - GPU/0-27000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO               + PCI[24.0] - PCI/0-28000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                             + PCI[24.0] - DEV/0-2a000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + LOC[5000.0] - GPU/0-2a000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO + PCI[24.0] - PCI/0-4b000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO               + PCI[24.0] - PCI/0-4f000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                             + PCI[24.0] - DEV/0-51000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + LOC[5000.0] - GPU/0-51000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO               + PCI[24.0] - PCI/0-55000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                             + PCI[24.0] - DEV/0-57000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + LOC[5000.0] - GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ==========================================
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO GPU/0-27000 :GPU/0-27000 (0/5000.0/LOC) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (1/5000.0/LOC) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO GPU/0-2a000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (0/5000.0/LOC) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (1/5000.0/LOC) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO GPU/0-51000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (0/5000.0/LOC) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (1/5000.0/LOC) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO GPU/0-57000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (0/5000.0/LOC) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (1/5000.0/LOC) 
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO NET/0-0 :GPU/0-27000 (6/1.2/PHB) GPU/0-2a000 (6/1.2/PHB) GPU/0-51000 (6/1.2/PHB) GPU/0-57000 (6/1.2/PHB) CPU/0-0 (2/1.2/PHB) NET/0-0 (0/5000.0/LOC) DEV/0-27000 (5/1.2/PHB) DEV/0-2a000 (5/1.2/PHB) DEV/0-51000 (5/1.2/PHB) DEV/0-57000 (5/1.2/PHB) 
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 6,12,56,59,77. (GPU affinity = 0-27,56-83 ; CPU affinity = 6,12,50,56,59,77,89,111).
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO NVLS multicast support is not available on dev 3
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Pattern 4, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Pattern 1, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Rank 3: 1 Net devices
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Rank 3: 0 CollNet devices
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO === System : maxBw 240.0 totalBw 240.0 ===
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO CPU/0-0 (1/1/2)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO + PCI[5000.0] - NIC/0-0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                 + NET[1.2] - NET/0-0 (0/0/0/1.250000)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO + PCI[24.0] - PCI/0-21000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO               + PCI[24.0] - PCI/0-25000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                             + PCI[24.0] - DEV/0-27000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + LOC[5000.0] - GPU/0-27000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO               + PCI[24.0] - PCI/0-28000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                             + PCI[24.0] - DEV/0-2a000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + LOC[5000.0] - GPU/0-2a000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO + PCI[24.0] - PCI/0-4b000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO               + PCI[24.0] - PCI/0-4f000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                             + PCI[24.0] - DEV/0-51000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + LOC[5000.0] - GPU/0-51000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO               + PCI[24.0] - PCI/0-55000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                             + PCI[24.0] - DEV/0-57000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + LOC[5000.0] - GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ==========================================
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO GPU/0-27000 :GPU/0-27000 (0/5000.0/LOC) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (1/5000.0/LOC) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO GPU/0-2a000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (0/5000.0/LOC) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (1/5000.0/LOC) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO GPU/0-51000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (0/5000.0/LOC) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (1/5000.0/LOC) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO GPU/0-57000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (0/5000.0/LOC) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (1/5000.0/LOC) 
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO NET/0-0 :GPU/0-27000 (6/1.2/PHB) GPU/0-2a000 (6/1.2/PHB) GPU/0-51000 (6/1.2/PHB) GPU/0-57000 (6/1.2/PHB) CPU/0-0 (2/1.2/PHB) NET/0-0 (0/5000.0/LOC) DEV/0-27000 (5/1.2/PHB) DEV/0-2a000 (5/1.2/PHB) DEV/0-51000 (5/1.2/PHB) DEV/0-57000 (5/1.2/PHB) 
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 6,12,56,59,77. (GPU affinity = 0-27,56-83 ; CPU affinity = 6,12,50,56,59,77,89,111).
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO NVLS multicast support is not available on dev 0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Pattern 4, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Pattern 1, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Rank 0: 1 Net devices
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Rank 0: 0 CollNet devices
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO === System : maxBw 240.0 totalBw 240.0 ===
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO CPU/0-0 (1/1/2)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO + PCI[5000.0] - NIC/0-0
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                 + NET[1.2] - NET/0-0 (0/0/0/1.250000)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO + PCI[24.0] - PCI/0-21000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO               + PCI[24.0] - PCI/0-25000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                             + PCI[24.0] - DEV/0-27000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + LOC[5000.0] - GPU/0-27000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO               + PCI[24.0] - PCI/0-28000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                             + PCI[24.0] - DEV/0-2a000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + LOC[5000.0] - GPU/0-2a000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO + PCI[24.0] - PCI/0-4b000 (1000c0101000ffff)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO               + PCI[24.0] - PCI/0-4f000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                             + PCI[24.0] - DEV/0-51000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + LOC[5000.0] - GPU/0-51000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO               + PCI[24.0] - PCI/0-55000 (1000c01010de13b8)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                             + PCI[24.0] - DEV/0-57000 (10de20b210de1463)
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + LOC[5000.0] - GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO                                           + NVL[240.0] - NVS/0-0
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO ==========================================
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO GPU/0-27000 :GPU/0-27000 (0/5000.0/LOC) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (1/5000.0/LOC) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO GPU/0-2a000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (0/5000.0/LOC) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (1/5000.0/LOC) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO GPU/0-51000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (0/5000.0/LOC) GPU/0-57000 (4/240.0/NVL) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (1/5000.0/LOC) DEV/0-57000 (3/240.0/NVL) 
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO GPU/0-57000 :GPU/0-27000 (4/240.0/NVL) GPU/0-2a000 (4/240.0/NVL) GPU/0-51000 (4/240.0/NVL) GPU/0-57000 (0/5000.0/LOC) NVS/0-0 (2/240.0/NVL) CPU/0-0 (4/24.0/PHB) NET/0-0 (6/1.2/PHB) DEV/0-27000 (3/240.0/NVL) DEV/0-2a000 (3/240.0/NVL) DEV/0-51000 (3/240.0/NVL) DEV/0-57000 (1/5000.0/LOC) 
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO NET/0-0 :GPU/0-27000 (6/1.2/PHB) GPU/0-2a000 (6/1.2/PHB) GPU/0-51000 (6/1.2/PHB) GPU/0-57000 (6/1.2/PHB) CPU/0-0 (2/1.2/PHB) NET/0-0 (0/5000.0/LOC) DEV/0-27000 (5/1.2/PHB) DEV/0-2a000 (5/1.2/PHB) DEV/0-51000 (5/1.2/PHB) DEV/0-57000 (5/1.2/PHB) 
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is 6,12,56,59,77. (GPU affinity = 0-27,56-83 ; CPU affinity = 6,12,50,56,59,77,89,111).
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO NVLS multicast support is not available on dev 2
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Pattern 4, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Pattern 1, crossNic 0, nChannels 12, bw 20.000000/20.000000, type NVL/PIX, sameChannels 1
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  0 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  1 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  2 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  3 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  4 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  5 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  6 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  7 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  8 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO  9 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO 10 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO 11 : GPU/0-27000 GPU/0-2a000 GPU/0-51000 GPU/0-57000
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Rank 2: 1 Net devices
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Rank 2: 0 CollNet devices
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO comm 0x5da27c4e16d0 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 0 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 12 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 1 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 13 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 2 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 14 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 3 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 15 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 4 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 16 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 5 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 17 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 6 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 18 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 7 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 19 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 8 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 20 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 9 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 21 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 10 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 22 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 11 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Tree 23 : 0 -> 1 -> 2/-1/-1
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO comm 0x5da27c60a040 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 00 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 01 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 02 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 03 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 04 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 05 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 06 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 07 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 08 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 09 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 10 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 11 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 00 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 01 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 02 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 03 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 04 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 05 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 06 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 07 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 08 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 09 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 10 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 11 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 12 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 13 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 14 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 15 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 12 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 13 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 14 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 15 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 16 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 17 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 16 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 17 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 18 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 19 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 20 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 21 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 22 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Ring 23 : 0 -> 1 -> 2
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0 [2] 2/-1/-1->1->0 [3] 2/-1/-1->1->0 [4] 2/-1/-1->1->0 [5] 2/-1/-1->1->0 [6] 2/-1/-1->1->0 [7] 2/-1/-1->1->0 [8] 2/-1/-1->1->0 [9] 2/-1/-1->1->0 [10] 2/-1/-1->1->0 [11] 2/-1/-1->1->0 [12] 2/-1/-1->1->0 [13] 2/-1/-1->1->0 [14] 2/-1/-1->1->0 [15] 2/-1/-1->1->0 [16] 2/-1/-1->1->0 [17] 2/-1/-1->1->0 [18] 2/-1/-1->1->0 [19] 2/-1/-1->1->0 [20] 2/-1/-1->1->0 [21] 2/-1/-1->1->0 [22] 2/-1/-1->1->0 [23] 2/-1/-1->1->0
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO P2P Chunksize set to 524288
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 18 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 19 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 20 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 21 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 22 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Ring 23 : 1 -> 2 -> 3
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1 [2] 3/-1/-1->2->1 [3] 3/-1/-1->2->1 [4] 3/-1/-1->2->1 [5] 3/-1/-1->2->1 [6] 3/-1/-1->2->1 [7] 3/-1/-1->2->1 [8] 3/-1/-1->2->1 [9] 3/-1/-1->2->1 [10] 3/-1/-1->2->1 [11] 3/-1/-1->2->1 [12] 3/-1/-1->2->1 [13] 3/-1/-1->2->1 [14] 3/-1/-1->2->1 [15] 3/-1/-1->2->1 [16] 3/-1/-1->2->1 [17] 3/-1/-1->2->1 [18] 3/-1/-1->2->1 [19] 3/-1/-1->2->1 [20] 3/-1/-1->2->1 [21] 3/-1/-1->2->1 [22] 3/-1/-1->2->1 [23] 3/-1/-1->2->1
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO P2P Chunksize set to 524288
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO comm 0x5da27c7329b0 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 00 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 01 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 02 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 03 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 04 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 05 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 06 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 07 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 08 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 09 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 10 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 11 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 12 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 13 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 14 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 15 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 16 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 17 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 18 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 19 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 20 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 21 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 22 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Ring 23 : 2 -> 3 -> 0
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2 [4] -1/-1/-1->3->2 [5] -1/-1/-1->3->2 [6] -1/-1/-1->3->2 [7] -1/-1/-1->3->2 [8] -1/-1/-1->3->2 [9] -1/-1/-1->3->2 [10] -1/-1/-1->3->2 [11] -1/-1/-1->3->2 [12] -1/-1/-1->3->2 [13] -1/-1/-1->3->2 [14] -1/-1/-1->3->2 [15] -1/-1/-1->3->2 [16] -1/-1/-1->3->2 [17] -1/-1/-1->3->2 [18] -1/-1/-1->3->2 [19] -1/-1/-1->3->2 [20] -1/-1/-1->3->2 [21] -1/-1/-1->3->2 [22] -1/-1/-1->3->2 [23] -1/-1/-1->3->2
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO P2P Chunksize set to 524288
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO comm 0x5da27c3b8d50 rank 0 nRanks 4 nNodes 1 localRanks 4 localRank 0 MNNVL 0
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 0 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 12 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 1 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 13 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 2 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 14 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 3 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 15 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 4 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 16 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 5 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 17 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 6 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 18 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 7 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 19 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 8 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 20 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 9 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 21 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 10 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 22 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 11 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Tree 23 : -1 -> 0 -> 1/-1/-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 00/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 01/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 02/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 03/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 04/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 05/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 06/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 07/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 08/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 09/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 10/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 11/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 12/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 13/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 14/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 15/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 16/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 17/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 18/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 19/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 20/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 21/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 22/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Channel 23/24 : 0 1 2 3
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 00 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 01 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 02 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 03 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 04 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 05 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 06 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 07 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 08 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 09 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 10 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 11 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 12 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 13 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 14 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 15 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 16 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 17 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 18 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 19 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 20 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 21 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 22 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Ring 23 : 3 -> 0 -> 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1 [4] 1/-1/-1->0->-1 [5] 1/-1/-1->0->-1 [6] 1/-1/-1->0->-1 [7] 1/-1/-1->0->-1 [8] 1/-1/-1->0->-1 [9] 1/-1/-1->0->-1 [10] 1/-1/-1->0->-1 [11] 1/-1/-1->0->-1 [12] 1/-1/-1->0->-1 [13] 1/-1/-1->0->-1 [14] 1/-1/-1->0->-1 [15] 1/-1/-1->0->-1 [16] 1/-1/-1->0->-1 [17] 1/-1/-1->0->-1 [18] 1/-1/-1->0->-1 [19] 1/-1/-1->0->-1 [20] 1/-1/-1->0->-1 [21] 1/-1/-1->0->-1 [22] 1/-1/-1->0->-1 [23] 1/-1/-1->0->-1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO P2P Chunksize set to 524288
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO NCCL_PROFILER_PLUGIN set by environment to STATIC_PLUGIN
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO PROFILER/Plugin: Loaded perftest (v6)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Successfully loaded external profiler plugin 
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Profiler event mask: 0x100e (4110) - Enabled: Coll P2p ProxyOp CeColl 
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 1 isAllCudaP2p 1
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO ncclP2pSchedule: group size used is 4
+xuwenjie-server-04:2357304:2357317 [0] NCCL INFO [Proxy Service] Device 1 CPU core 6
+xuwenjie-server-04:2357304:2357317 [1] NCCL INFO proxy listening socket at 10.87.37.139<43265>
+xuwenjie-server-04:2357304:2357318 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 6
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Profiler event mask: 0x100e (4110) - Enabled: Coll P2p ProxyOp CeColl 
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 1 isAllCudaP2p 1
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO ncclP2pSchedule: group size used is 4
+xuwenjie-server-04:2357304:2357319 [0] NCCL INFO [Proxy Service] Device 2 CPU core 56
+xuwenjie-server-04:2357304:2357319 [2] NCCL INFO proxy listening socket at 10.87.37.139<58995>
+xuwenjie-server-04:2357304:2357320 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 56
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Profiler event mask: 0x100e (4110) - Enabled: Coll P2p ProxyOp CeColl 
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 1 isAllCudaP2p 1
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ncclP2pSchedule: group size used is 4
+xuwenjie-server-04:2357304:2357321 [0] NCCL INFO [Proxy Service] Device 0 CPU core 56
+xuwenjie-server-04:2357304:2357321 [0] NCCL INFO proxy listening socket at 10.87.37.139<34765>
+xuwenjie-server-04:2357304:2357322 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 6
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Profiler event mask: 0x100e (4110) - Enabled: Coll P2p ProxyOp CeColl 
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 1 isAllCudaP2p 1
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ncclP2pSchedule: group size used is 4
+xuwenjie-server-04:2357304:2357323 [0] NCCL INFO [Proxy Service] Device 3 CPU core 56
+xuwenjie-server-04:2357304:2357323 [3] NCCL INFO proxy listening socket at 10.87.37.139<60221>
+xuwenjie-server-04:2357304:2357324 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 56
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO 24 coll channels, 24 collnet channels, 0 nvls channels, 32 p2p channels, 32 p2p channels per peer
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO 24 coll channels, 24 collnet channels, 0 nvls channels, 32 p2p channels, 32 p2p channels per peer
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO   Algorithm   |                            Tree                  |                            Ring                  |                   CollNetDirect                  |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO   Protocol    |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  Max NThreads |            512 |            640 |            512 |            512 |            640 |            512 |              0 |              0 |            640 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     Broadcast |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     7.2/  87.7 |    15.9/ 220.8 |    11.8/ 240.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO        Reduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     7.2/  87.7 |    15.9/ 220.8 |    11.8/ 240.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     AllGather |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     8.4/ 116.9 |    19.7/ 294.4 |    18.6/ 320.0 |     2.4/   0.0 |     2.4/   0.0 |    40.8/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ReduceScatter |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     8.4/ 116.9 |    19.7/ 294.4 |    18.6/ 320.0 |     2.4/   0.0 |     2.4/   0.0 |    40.8/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     AllReduce |    10.4/  29.1 |    21.5/  85.9 |    32.4/ 110.4 |    10.2/  58.5 |    25.4/ 147.2 |    28.8/ 160.0 |     2.4/   0.0 |     2.4/   0.0 |    40.8/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO   Algorithm   |                    CollNetChain                  |                            NVLS                  |                        NVLSTree                  |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO   Protocol    |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  Max NThreads |              0 |              0 |            640 |              0 |              0 |            640 |              0 |              0 |            640 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     Broadcast |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO        Reduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     AllGather |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ReduceScatter |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     AllReduce |     0.0/   0.0 |     0.0/   0.0 |    46.8/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO   Algorithm   |                             PAT                  |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO   Protocol    |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO  Max NThreads |              0 |              0 |              0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     Broadcast |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO        Reduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     AllGather |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ReduceScatter |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO     AllReduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO 24 coll channels, 24 collnet channels, 0 nvls channels, 32 p2p channels, 32 p2p channels per peer
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO CC Off, workFifoBytes 1048576
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO 24 coll channels, 24 collnet channels, 0 nvls channels, 32 p2p channels, 32 p2p channels per peer
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO ncclCommInitRankConfig comm 0x5da27c60a040 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 51000 commId 0xdf2416e3f6e2c579 - Init COMPLETE
+xuwenjie-server-04:2357304:2357314 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 1.14 (kernels 0.80, alloc 0.05, bootstrap 0.04, allgathers 0.00, topo 0.10, graphs 0.00, connections 0.12, rest 0.03)
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO ncclCommInitRankConfig comm 0x5da27c7329b0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 57000 commId 0xdf2416e3f6e2c579 - Init COMPLETE
+xuwenjie-server-04:2357304:2357315 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 1.14 (kernels 0.80, alloc 0.06, bootstrap 0.04, allgathers 0.01, topo 0.09, graphs 0.00, connections 0.06, rest 0.08)
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO ncclCommInitRankConfig comm 0x5da27c3b8d50 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 27000 commId 0xdf2416e3f6e2c579 - Init COMPLETE
+xuwenjie-server-04:2357304:2357312 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 1.14 (kernels 0.81, alloc 0.06, bootstrap 0.03, allgathers 0.01, topo 0.10, graphs 0.00, connections 0.07, rest 0.07)
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO ncclCommInitRankConfig comm 0x5da27c4e16d0 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 2a000 commId 0xdf2416e3f6e2c579 - Init COMPLETE
+xuwenjie-server-04:2357304:2357313 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 1.14 (kernels 0.81, alloc 0.05, bootstrap 0.03, allgathers 0.01, topo 0.09, graphs 0.00, connections 0.08, rest 0.07)
+#
+#                                                              out-of-place                       in-place                                                         tuning                                            
+#       size         count      type   redop    root     time   algbw   busbw  #wrong     time   algbw   busbw  #wrong  impl  algo            proto     kernelVariant       sync      #channels  #warps  netChunkSize
+#        (B)    (elements)                               (us)  (GB/s)  (GB/s)             (us)  (GB/s)  (GB/s)                                                                                                       
+       10240          5120      half     sum      -1xuwenjie-server-04:2357304:2357304 [3] NCCL INFO Symmetric VA size=80GB
+xuwenjie-server-04:2357304:2357304 [2] NCCL INFO Symmetric VA size=80GB
+xuwenjie-server-04:2357304:2357304 [1] NCCL INFO Symmetric VA size=80GB
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO Symmetric VA size=80GB
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 00/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 01/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 02/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 03/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 00/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 00/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 04/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 01/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 02/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 01/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 05/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 02/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 02/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 03/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 06/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 03/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 03/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 04/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 04/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 04/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 07/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 05/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 05/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 08/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 06/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 06/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 05/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 09/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 06/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 07/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 07/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 10/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 07/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 08/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 08/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 08/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 11/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 09/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 09/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 09/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 12/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 10/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 10/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 11/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 11/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 13/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 10/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 12/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 14/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 11/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 13/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 15/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 12/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 12/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 14/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 13/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 16/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 13/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 14/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 14/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 17/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 15/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 15/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 18/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 15/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 16/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 16/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 16/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 19/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 17/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 17/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 17/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 18/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 18/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 20/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 18/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 19/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 21/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 19/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 20/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 21/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 22/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Channel 23/0 : 3[3] -> 0[0] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 20/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 21/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 22/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Channel 23/0 : 1[1] -> 2[2] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 22/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 19/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 20/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 21/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 22/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Channel 23/0 : 0[0] -> 1[1] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Channel 23/0 : 2[2] -> 3[3] via P2P/direct pointer/read
+xuwenjie-server-04:2357304:2357325 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+xuwenjie-server-04:2357304:2357327 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+xuwenjie-server-04:2357304:2357326 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+xuwenjie-server-04:2357304:2357328 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+  1234.49    0.01    0.01       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10240 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+  1266.11    0.01    0.01       0  GEN   RING            LL        N/A                 N/A       1          8       N/A         
+       20480         10240      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+  1251.64    0.02    0.02       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20480 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..0}
+  2354.95    0.01    0.01       0  GEN   RING            LL        N/A                 N/A       1          16      N/A         
+       40960         20480      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+  1313.47    0.03    0.05       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 40960 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..1}
+  1628.49    0.03    0.04       0  GEN   RING            LL        N/A                 N/A       2          16      N/A         
+       81920         40960      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+   403.75    0.20    0.30       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 81920 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..4}
+   858.27    0.10    0.14       0  GEN   RING            LL        N/A                 N/A       5          16      N/A         
+      163840         81920      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+  1775.78    0.09    0.14       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 163840 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..9}
+  1269.68    0.13    0.19       0  GEN   RING            LL        N/A                 N/A       10         16      N/A         
+      327680        163840      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+   218.27    1.50    2.25       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 327680 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..19}
+   595.16    0.55    0.83       0  GEN   RING            LL        N/A                 N/A       20         16      N/A         
+      655360        327680      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+   652.27    1.00    1.51       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 655360 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+  1407.98    0.47    0.70       0  GEN   RING            LL        N/A                 N/A       23         16      N/A         
+     1310720        655360      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+  1439.22    0.91    1.37       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 1310720 Bytes -> Algo RING proto LL channel{Lo..Hi}={0..22}
+   612.84    2.14    3.21       0  GEN   RING            LL        N/A                 N/A       23         16      N/A         
+     2621440       1310720      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+  1960.87    1.34    2.01       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 2621440 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+  1420.48    1.85    2.77       0  GEN   RING            LL128     N/A                 N/A       23         20      N/A         
+     5242880       2621440      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+   291.61   17.98   26.97       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 5242880 Bytes -> Algo RING proto LL128 channel{Lo..Hi}={0..22}
+  1377.39    3.81    5.71       0  GEN   RING            LL128     N/A                 N/A       23         20      N/A         
+    10485760       5242880      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+   977.03   10.73   16.10       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 10485760 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+   844.04   12.42   18.64       0  GEN   RING            SIMPLE    N/A                 N/A       24         17      N/A         
+    20971520      10485760      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+   524.39   39.99   59.99       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 20971520 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+  1445.16   14.51   21.77       0  GEN   RING            SIMPLE    N/A                 N/A       24         17      N/A         
+    41943040      20971520      half     sum      -1xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+  1603.83   26.15   39.23       0xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+xuwenjie-server-04:2357304:2357304 [0] NCCL INFO AllReduce: 41943040 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+  1699.64   24.68   37.02       0  GEN   RING            SIMPLE    N/A                 N/A       24         17      N/A         
+# Out of bounds values : 0 OK
+# Avg bus bandwidth    : 9.26802 
+#
+# Collective test concluded: all_reduce_perf
+#
+

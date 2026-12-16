@@ -1,0 +1,2 @@
+dd026b4ee630b24086c8c1ddac2f8e258decf2f819632fff2874670978f0cb45  /home/xuwenjie/a100-nccl/single-20261203T060038Z.WYoWWB/build-cuda13.5/all_reduce_perf
+7989f98d54ca339784d1734f68debbbfc4a659a67f4a21700dd9417178df5626  /home/xuwenjie/a100-nccl/llama13b-tp4-1216/run.sh

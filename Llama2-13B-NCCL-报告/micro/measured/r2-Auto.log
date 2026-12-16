@@ -1,0 +1,35 @@
+# nccl-tests version 2.22.0 (unknown) nccl-headers=23007 nccl-library=23007
+# Collective test starting: all_reduce_perf
+# nThread 1 nGpus 4 minBytes 10240 maxBytes 41943040 step: 2(factor) warmup iters: 20 iters: 100 agg iters: 1 validation: 1 graph: 0 unalign: 0
+#
+# Using devices
+#  Rank  0 Group  0 Pid 2358141 on xuwenjie-server-04 device  0 [0000:27:00] NVIDIA A100-SXM4-80GB
+#  Rank  1 Group  0 Pid 2358141 on xuwenjie-server-04 device  1 [0000:2a:00] NVIDIA A100-SXM4-80GB
+#  Rank  2 Group  0 Pid 2358141 on xuwenjie-server-04 device  2 [0000:51:00] NVIDIA A100-SXM4-80GB
+#  Rank  3 Group  0 Pid 2358141 on xuwenjie-server-04 device  3 [0000:57:00] NVIDIA A100-SXM4-80GB
+NCCL version 2.30.7+cuda13.3
+
+[2026-12-16 09:24:02] xuwenjie-server-04:2358141:2358152 [3] misc/ibvwrap.cc:185 (wrap_ibv_alloc_pd) NCCL WARN lib wrapper not initialized.
+#
+#                                                              out-of-place                       in-place                                                         tuning                                            
+#       size         count      type   redop    root     time   algbw   busbw  #wrong     time   algbw   busbw  #wrong  impl  algo            proto     kernelVariant       sync      #channels  #warps  netChunkSize
+#        (B)    (elements)                               (us)  (GB/s)  (GB/s)             (us)  (GB/s)  (GB/s)                                                                                                       
+       10240          5120      half     sum      -1   141.37    0.07    0.11       0   173.67    0.06    0.09       0  GEN   RING            LL        N/A                 N/A       1          8       N/A         
+       20480         10240      half     sum      -1   244.55    0.08    0.13       0   176.68    0.12    0.17       0  GEN   RING            LL        N/A                 N/A       1          16      N/A         
+       40960         20480      half     sum      -1   531.31    0.08    0.12       0   180.04    0.23    0.34       0  GEN   RING            LL        N/A                 N/A       2          16      N/A         
+       81920         40960      half     sum      -1   193.05    0.42    0.64       0   183.08    0.45    0.67       0  GEN   RING            LL        N/A                 N/A       5          16      N/A         
+      163840         81920      half     sum      -1   273.43    0.60    0.90       0    87.60    1.87    2.81       0  GEN   RING            LL        N/A                 N/A       10         16      N/A         
+      327680        163840      half     sum      -1   552.30    0.59    0.89       0   408.69    0.80    1.20       0  GEN   RING            LL        N/A                 N/A       20         16      N/A         
+      655360        327680      half     sum      -1   159.11    4.12    6.18       0   183.90    3.56    5.35       0  GEN   RING            LL        N/A                 N/A       23         16      N/A         
+     1310720        655360      half     sum      -1   267.28    4.90    7.36       0   285.66    4.59    6.88       0  GEN   RING            LL        N/A                 N/A       23         16      N/A         
+     2621440       1310720      half     sum      -1   287.52    9.12   13.68       0   484.40    5.41    8.12       0  GEN   RING            LL128     N/A                 N/A       23         20      N/A         
+     5242880       2621440      half     sum      -1  1171.60    4.47    6.71       0  1347.61    3.89    5.84       0  GEN   RING            LL128     N/A                 N/A       23         20      N/A         
+    10485760       5242880      half     sum      -1  1071.06    9.79   14.69       0  1316.05    7.97   11.95       0  GEN   RING            SIMPLE    N/A                 N/A       24         17      N/A         
+    20971520      10485760      half     sum      -1  2474.86    8.47   12.71       0  1948.95   10.76   16.14       0  GEN   RING            SIMPLE    N/A                 N/A       24         17      N/A         
+    41943040      20971520      half     sum      -1  2371.93   17.68   26.52       0  2661.85   15.76   23.64       0  GEN   RING            SIMPLE    N/A                 N/A       24         17      N/A         
+# Out of bounds values : 0 OK
+# Avg bus bandwidth    : 6.68503 
+#
+# Collective test concluded: all_reduce_perf
+#
+

@@ -1,0 +1,35 @@
+# nccl-tests version 2.22.0 (unknown) nccl-headers=23007 nccl-library=23007
+# Collective test starting: all_reduce_perf
+# nThread 1 nGpus 4 minBytes 10240 maxBytes 41943040 step: 2(factor) warmup iters: 20 iters: 100 agg iters: 1 validation: 1 graph: 0 unalign: 0
+#
+# Using devices
+#  Rank  0 Group  0 Pid 2357611 on xuwenjie-server-04 device  0 [0000:27:00] NVIDIA A100-SXM4-80GB
+#  Rank  1 Group  0 Pid 2357611 on xuwenjie-server-04 device  1 [0000:2a:00] NVIDIA A100-SXM4-80GB
+#  Rank  2 Group  0 Pid 2357611 on xuwenjie-server-04 device  2 [0000:51:00] NVIDIA A100-SXM4-80GB
+#  Rank  3 Group  0 Pid 2357611 on xuwenjie-server-04 device  3 [0000:57:00] NVIDIA A100-SXM4-80GB
+NCCL version 2.30.7+cuda13.3
+
+[2026-12-16 09:22:47] xuwenjie-server-04:2357611:2357619 [0] misc/ibvwrap.cc:185 (wrap_ibv_alloc_pd) NCCL WARN lib wrapper not initialized.
+#
+#                                                              out-of-place                       in-place                                                         tuning                                            
+#       size         count      type   redop    root     time   algbw   busbw  #wrong     time   algbw   busbw  #wrong  impl  algo            proto     kernelVariant       sync      #channels  #warps  netChunkSize
+#        (B)    (elements)                               (us)  (GB/s)  (GB/s)             (us)  (GB/s)  (GB/s)                                                                                                       
+       10240          5120      half     sum      -1   177.73    0.06    0.09       0   185.59    0.06    0.08       0  GEN   TREE            SIMPLE    N/A                 N/A       1          20      N/A         
+       20480         10240      half     sum      -1   258.27    0.08    0.12       0   303.91    0.07    0.10       0  GEN   TREE            SIMPLE    N/A                 N/A       1          20      N/A         
+       40960         20480      half     sum      -1   188.73    0.22    0.33       0   231.96    0.18    0.26       0  GEN   TREE            SIMPLE    N/A                 N/A       1          20      N/A         
+       81920         40960      half     sum      -1   358.71    0.23    0.34       0   300.41    0.27    0.41       0  GEN   TREE            SIMPLE    N/A                 N/A       2          20      N/A         
+      163840         81920      half     sum      -1   621.50    0.26    0.40       0   196.94    0.83    1.25       0  GEN   TREE            SIMPLE    N/A                 N/A       5          20      N/A         
+      327680        163840      half     sum      -1   457.33    0.72    1.07       0   202.75    1.62    2.42       0  GEN   TREE            SIMPLE    N/A                 N/A       10         20      N/A         
+      655360        327680      half     sum      -1   512.83    1.28    1.92       0   418.65    1.57    2.35       0  GEN   TREE            SIMPLE    N/A                 N/A       20         20      N/A         
+     1310720        655360      half     sum      -1   401.38    3.27    4.90       0   451.94    2.90    4.35       0  GEN   TREE            SIMPLE    N/A                 N/A       20         20      N/A         
+     2621440       1310720      half     sum      -1   759.32    3.45    5.18       0   420.78    6.23    9.34       0  GEN   TREE            SIMPLE    N/A                 N/A       23         20      N/A         
+     5242880       2621440      half     sum      -1   936.01    5.60    8.40       0   745.96    7.03   10.54       0  GEN   TREE            SIMPLE    N/A                 N/A       23         20      N/A         
+    10485760       5242880      half     sum      -1   846.84   12.38   18.57       0   990.17   10.59   15.88       0  GEN   TREE            SIMPLE    N/A                 N/A       24         20      N/A         
+    20971520      10485760      half     sum      -1  1271.28   16.50   24.74       0  1283.75   16.34   24.50       0  GEN   TREE            SIMPLE    N/A                 N/A       24         20      N/A         
+    41943040      20971520      half     sum      -1  2273.53   18.45   27.67       0  2191.31   19.14   28.71       0  GEN   TREE            SIMPLE    N/A                 N/A       24         20      N/A         
+# Out of bounds values : 0 OK
+# Avg bus bandwidth    : 7.45945 
+#
+# Collective test concluded: all_reduce_perf
+#
+

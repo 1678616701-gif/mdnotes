@@ -1,0 +1,35 @@
+# nccl-tests version 2.22.0 (unknown) nccl-headers=23007 nccl-library=23007
+# Collective test starting: all_reduce_perf
+# nThread 1 nGpus 4 minBytes 10240 maxBytes 41943040 step: 2(factor) warmup iters: 20 iters: 100 agg iters: 1 validation: 1 graph: 0 unalign: 0
+#
+# Using devices
+#  Rank  0 Group  0 Pid 2358190 on xuwenjie-server-04 device  0 [0000:27:00] NVIDIA A100-SXM4-80GB
+#  Rank  1 Group  0 Pid 2358190 on xuwenjie-server-04 device  1 [0000:2a:00] NVIDIA A100-SXM4-80GB
+#  Rank  2 Group  0 Pid 2358190 on xuwenjie-server-04 device  2 [0000:51:00] NVIDIA A100-SXM4-80GB
+#  Rank  3 Group  0 Pid 2358190 on xuwenjie-server-04 device  3 [0000:57:00] NVIDIA A100-SXM4-80GB
+NCCL version 2.30.7+cuda13.3
+
+[2026-12-16 09:24:14] xuwenjie-server-04:2358190:2358199 [1] misc/ibvwrap.cc:185 (wrap_ibv_alloc_pd) NCCL WARN lib wrapper not initialized.
+#
+#                                                              out-of-place                       in-place                                                         tuning                                            
+#       size         count      type   redop    root     time   algbw   busbw  #wrong     time   algbw   busbw  #wrong  impl  algo            proto     kernelVariant       sync      #channels  #warps  netChunkSize
+#        (B)    (elements)                               (us)  (GB/s)  (GB/s)             (us)  (GB/s)  (GB/s)                                                                                                       
+       10240          5120      half     sum      -1   426.89    0.02    0.04       0   545.44    0.02    0.03       0  GEN   TREE            LL128     N/A                 N/A       1          20      N/A         
+       20480         10240      half     sum      -1   138.00    0.15    0.22       0   204.21    0.10    0.15       0  GEN   TREE            LL128     N/A                 N/A       2          20      N/A         
+       40960         20480      half     sum      -1   301.17    0.14    0.20       0   561.37    0.07    0.11       0  GEN   TREE            LL128     N/A                 N/A       3          20      N/A         
+       81920         40960      half     sum      -1   116.49    0.70    1.05       0   147.40    0.56    0.83       0  GEN   TREE            LL128     N/A                 N/A       5          20      N/A         
+      163840         81920      half     sum      -1   487.21    0.34    0.50       0   287.30    0.57    0.86       0  GEN   TREE            LL128     N/A                 N/A       10         20      N/A         
+      327680        163840      half     sum      -1   179.87    1.82    2.73       0   289.78    1.13    1.70       0  GEN   TREE            LL128     N/A                 N/A       20         20      N/A         
+      655360        327680      half     sum      -1   159.92    4.10    6.15       0   184.83    3.55    5.32       0  GEN   TREE            LL128     N/A                 N/A       20         20      N/A         
+     1310720        655360      half     sum      -1   172.70    7.59   11.38       0   337.22    3.89    5.83       0  GEN   TREE            LL128     N/A                 N/A       20         20      N/A         
+     2621440       1310720      half     sum      -1   505.41    5.19    7.78       0   809.94    3.24    4.85       0  GEN   TREE            LL128     N/A                 N/A       23         20      N/A         
+     5242880       2621440      half     sum      -1   980.67    5.35    8.02       0  1106.98    4.74    7.10       0  GEN   TREE            LL128     N/A                 N/A       23         20      N/A         
+    10485760       5242880      half     sum      -1  1723.53    6.08    9.13       0  1850.20    5.67    8.50       0  GEN   TREE            LL128     N/A                 N/A       24         20      N/A         
+    20971520      10485760      half     sum      -1  2157.18    9.72   14.58       0  2951.03    7.11   10.66       0  GEN   TREE            LL128     N/A                 N/A       24         20      N/A         
+    41943040      20971520      half     sum      -1  4348.97    9.64   14.47       0  3969.15   10.57   15.85       0  GEN   TREE            LL128     N/A                 N/A       24         20      N/A         
+# Out of bounds values : 0 OK
+# Avg bus bandwidth    : 5.30973 
+#
+# Collective test concluded: all_reduce_perf
+#
+
