@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "集合通信实验.md",
+                "file": "简单实验.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "集合通信实验"
+              "title": "简单实验"
             }
           },
           {
@@ -271,13 +271,15 @@
   },
   "active": "fbfb65e918c62427",
   "lastOpenFiles": [
-    "简单实验.md",
+    "Pasted image 20261216154018.png",
+    "学习内容笔记.md",
     "集合通信实验.md",
+    "未命名.base",
+    "简单实验.md",
     "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
     "Excalidraw/Drawing 2026-12-15 19.23.13.excalidraw.md",
     "file:D:/Codex/工作/a100-pd4/results/ringtree-1215-01/report.md",
     "file:D:/Codex/工作/a100-pd4/实验一-Ring与Tree对比.md",
-    "未命名.base",
     "Pasted image 20261215144336.png",
     "file:C:/Users/徐文杰/Desktop/实验/P_D分离通信优化.md",
     "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
@@ -297,7 +299,6 @@
     "file:C:/Users/徐文杰/Desktop/论文/Meta_RoCE_论文.md",
     "photo/Pasted image 20261208143202.png",
     "file:C:/Users/徐文杰/Desktop/论文/Alibaba_Stellar_RDMA论文精读笔记.md",
-    "学习内容笔记.md",
     "file:C:/Users/徐文杰/Desktop/Llama2_13B_PD四卡通信实验_完整分析报告.md",
     "file:C:/Users/徐文杰/Desktop/第三轮实验方案_通信负载感知的KV发送调度.md",
     "file:D:/Codex/2026-12-10/referenced-chatgpt-conversation-this-is-an/outputs/Llama2-13B_四卡PD通信优化_第二轮实验报告.md",
