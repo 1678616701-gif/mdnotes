@@ -1,4 +1,4 @@
-# Obsidian 窗口布局与缓存
+# Obsidian 本地工作区
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache/
@@ -9,9 +9,21 @@
 # 回收站
 .trash/
 
-# 操作系统文件
+# 系统文件
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Python 缓存与环境
+__pycache__/
+.venv/
+venv/
+
+# 模型权重
+*.safetensors
+*.ckpt
+*.pt
+*.pth
 
 # 敏感信息
 .env
