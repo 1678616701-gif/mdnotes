@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
+                "file": "Llama2-13B-NCCL-报告/实验报告.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GPU消费进度反馈与多路径发送调度研究"
+              "title": "实验报告"
             }
           },
           {
@@ -269,8 +269,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7a949271cc9b00f7",
+  "active": "90cc0152f2795170",
   "lastOpenFiles": [
+    "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
     "Llama2-13B-NCCL-报告/model/run1/warnings.txt",
     "Llama2-13B-NCCL-报告/model/run1/topo.txt",
     "Llama2-13B-NCCL-报告/model/run1/summary.csv",
@@ -281,7 +282,6 @@
     "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple-rank3.json",
     "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple-rank2.json",
     "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple-rank1.json",
-    "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple-rank0.json",
     "Llama2-13B-NCCL-报告/model/run1/model.png",
     "Llama2-13B-NCCL-报告/model/实验方案.md",
     "Llama2-13B-NCCL-报告/model/实测解读.md",
@@ -306,7 +306,6 @@
     "Llama2-13B-NCCL-报告/实验报告.md",
     "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
     "Excalidraw/Drawing 2026-12-15 19.23.13.excalidraw.md",
-    "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
     "简单实验.md",
     "学习内容笔记.md",
     "集合通信实验.md",
