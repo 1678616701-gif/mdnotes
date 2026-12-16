@@ -53,12 +53,14 @@
             "id": "90cc0152f2795170",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Llama2-13B-NCCL-报告/figures/tp.png"
+                "file": "Llama2-13B-NCCL-报告/实验报告.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "tp"
+              "icon": "lucide-file",
+              "title": "实验报告"
             }
           },
           {
@@ -269,6 +271,7 @@
   },
   "active": "90cc0152f2795170",
   "lastOpenFiles": [
+    "Llama2-13B-NCCL-报告/figures/tp.png",
     "Llama2-13B-NCCL-报告/figures/relative.png",
     "Llama2-13B-NCCL-报告/figures/cdf.png",
     "Llama2-13B-NCCL-报告/figures/auto.png",
@@ -299,7 +302,6 @@
     "Llama2-13B-NCCL-报告/Llama2-13B-NCCL-报告/micro/实验方案.md",
     "Llama2-13B-NCCL-报告/Llama2-13B-NCCL-报告/figures/tp.png",
     "Llama2-13B-NCCL-报告/Llama2-13B-NCCL-报告/figures/relative.png",
-    "Llama2-13B-NCCL-报告/Llama2-13B-NCCL-报告/figures/layers.png",
     "Llama2-13B-NCCL-报告/Llama2-13B-NCCL-报告/analysis/tables.md",
     "Llama2-13B-NCCL-报告/Llama2-13B-NCCL-报告/实验报告.md",
     "Llama2-13B-NCCL-报告/analysis/tables.md",
