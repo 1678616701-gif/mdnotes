@@ -1,7 +1,0 @@
-xuwenjie-server-04:2365132:2365132 [3] NCCL INFO NCCL version 2.30.7+cuda13.3
-xuwenjie-server-04:2365132:2365132 [3] NCCL INFO NCCL git version HEAD a5187fa2e
-xuwenjie-server-04:2365132:2365132 [3] NCCL INFO transport/net_ib/init.cc:526 (ncclIbInit) -> 3
-
-[2026-12-16 10:16:55] xuwenjie-server-04:2365132:2365132 [3] misc/ibvwrap.cc:185 (wrap_ibv_alloc_pd) NCCL WARN lib wrapper not initialized.
-xuwenjie-server-04:2365132:2365132 [3] NCCL INFO transport/net_ib/gdr.cc:55 (ibDmaBufSupportInitOnce) -> 3
-xuwenjie-server-04:2365132:2365132 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so

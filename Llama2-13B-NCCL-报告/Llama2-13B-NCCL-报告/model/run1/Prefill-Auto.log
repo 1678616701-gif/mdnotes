@@ -1,6 +1,0 @@
-Prefill Auto torch 2.14.0+cu130 nccl (2, 30, 7)
-layers 10 peak MiB 524.14453125
-layers 20 peak MiB 524.14453125
-layers 30 peak MiB 524.14453125
-layers 40 peak MiB 524.14453125
-done Prefill Auto token 10466
