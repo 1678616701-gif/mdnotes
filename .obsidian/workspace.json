@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "学习内容笔记.md",
+                "file": "关于集合通信负载的网络优化方法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "学习内容笔记"
+              "title": "关于集合通信负载的网络优化方法"
             }
           },
           {
@@ -55,16 +55,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GPU消费反馈与多路径发送调度/未命名.md",
+                "file": "GPU消费反馈与多路径发送调度/调研.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "调研"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -243,14 +242,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e5d74128582c81bd",
+  "active": "3f810a33921bb417",
   "lastOpenFiles": [
-    "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
-    "GPU消费反馈与多路径发送调度/未命名.md",
     "学习内容笔记.md",
-    "GPU消费反馈与多路径发送调度",
-    "Llama2-13B-NCCL-报告/实验报告.md",
     "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
+    "Llama2-13B-NCCL-报告/实验报告.md",
+    "GPU消费反馈与多路径发送调度/调研.md",
+    "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
+    "GPU消费反馈与多路径发送调度",
     "Pasted image 20261217102855.png",
     "Pasted image 20261217101023.png",
     "Excalidraw/Drawing 2026-12-15 19.23.13.excalidraw.md",
