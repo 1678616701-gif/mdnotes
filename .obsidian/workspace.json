@@ -48,23 +48,9 @@
               "icon": "lucide-file",
               "title": "GPU消费进度反馈与多路径发送调度研究"
             }
-          },
-          {
-            "id": "e5d74128582c81bd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GPU消费反馈与多路径发送调度/调研.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "调研"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -243,13 +229,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7a0e664f30afbd58",
+  "active": "90cc0152f2795170",
   "lastOpenFiles": [
-    "GPU消费反馈与多路径发送调度/调研.md",
     "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
+    "GPU消费反馈与多路径发送调度/调研.md",
+    "Llama2-13B-NCCL-报告/实验报告.md",
     "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
     "学习内容笔记.md",
-    "Llama2-13B-NCCL-报告/实验报告.md",
     "关于集合通信负载的网络优化方法.md",
     "GPU消费反馈与多路径发送调度",
     "Pasted image 20261217102855.png",
