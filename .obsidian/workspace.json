@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -229,11 +229,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90cc0152f2795170",
+  "active": "7a0e664f30afbd58",
   "lastOpenFiles": [
+    "Llama2-13B-NCCL-报告/实验报告.md",
     "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
     "GPU消费反馈与多路径发送调度/调研.md",
-    "Llama2-13B-NCCL-报告/实验报告.md",
     "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
     "学习内容笔记.md",
     "关于集合通信负载的网络优化方法.md",
