@@ -1,0 +1,7 @@
+Decode Ring-LL torch 2.14.0+cu130 nccl (2, 30, 7)
+layers 10 peak MiB 200.2509765625
+layers 20 peak MiB 200.2509765625
+layers 30 peak MiB 200.2509765625
+layers 40 peak MiB 200.2509765625
+max abs logit delta 0.015625
+done Decode Ring-LL token 10466
