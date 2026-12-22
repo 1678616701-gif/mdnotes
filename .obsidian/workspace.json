@@ -34,23 +34,9 @@
               "icon": "lucide-file",
               "title": "实验报告"
             }
-          },
-          {
-            "id": "7a0e664f30afbd58",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "GPU消费进度反馈与多路径发送调度研究"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,9 +217,9 @@
   },
   "active": "ad69597823929b24",
   "lastOpenFiles": [
-    "未命名",
-    "Llama2-13B-NCCL-报告/实验报告.md",
     "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
+    "Open_RDMA",
+    "Llama2-13B-NCCL-报告/实验报告.md",
     "GPU消费反馈与多路径发送调度/调研.md",
     "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
     "学习内容笔记.md",
@@ -256,7 +242,6 @@
     "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple.log",
     "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple.done",
     "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple-rank3.json",
-    "Llama2-13B-NCCL-报告/model/run1/Prefill-Tree-Simple-rank2.json",
     "Llama2-13B-NCCL-报告/model/run1/model.png",
     "Llama2-13B-NCCL-报告/model/实验方案.md",
     "Llama2-13B-NCCL-报告/model/实测解读.md",
