@@ -31,10 +31,5 @@ venv/
 *.pem
 *.key
 
-.obsidian/workspace.json
-<<<<<<< HEAD
+..obsidian/workspace.json
 .obsidian/workspace-mobile.json
-=======
-.obsidian/workspace-mobile.json
-/.obsidian/workspace.json
->>>>>>> origin/main
