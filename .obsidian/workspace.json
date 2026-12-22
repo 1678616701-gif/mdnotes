@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
+                "file": "集合通信实验.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wailmote-使用手册"
-            }
-          },
-          {
-            "id": "90cc0152f2795170",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "title": "集合通信实验"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -215,8 +200,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90cc0152f2795170",
+  "active": "118f5bb10d300809",
   "lastOpenFiles": [
+    "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
     "集合通信实验.md",
     "简单实验.md",
     "photo/Pasted image 20261217102855.png",
@@ -231,7 +217,6 @@
     "GPU消费反馈与多路径发送调度/调研.md",
     "file:C:/Users/徐文杰/Desktop/GPU消费进度反馈与多路径发送调度研究.md",
     "Open_RDMA",
-    "file:C:/Users/徐文杰/Desktop/论文/key/Wailmote-使用手册.md",
     "学习内容笔记.md",
     "关于集合通信负载的网络优化方法.md",
     "GPU消费反馈与多路径发送调度",
