@@ -30,3 +30,6 @@ venv/
 .env.*
 *.pem
 *.key
+
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
