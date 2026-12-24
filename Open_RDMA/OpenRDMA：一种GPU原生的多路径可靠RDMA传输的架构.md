@@ -106,3 +106,5 @@ OpenRDMA 软件层支持 CPU 和 GPU 双路径任务提交。CPU Driver 和 Runt
 主机端运行CPU和运行时
 Aperture 地址访问窗口  为设备映射出的一段可访问的地址空间
 CPU负责配置窗口，GPU通过串口提交门铃
+CPU为GPU建立的地址映射，这个地址是网卡的设备地址
+![[Pasted image 20261224211336.png|356]]
