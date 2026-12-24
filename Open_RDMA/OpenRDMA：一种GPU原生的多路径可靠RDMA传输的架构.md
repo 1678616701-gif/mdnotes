@@ -99,4 +99,6 @@ OpenRDMA：GPU角度门铃进，标志出，发送端GPU通过doorbell提交通�
 
 ![[Pasted image 20261224182418.png]]
 三层结构
-Host/GPU 软件层
+
+**Host/GPU 软件**
+OpenRDMA 软件层支持 CPU 和 GPU 双路径任务提交。CPU Driver 和 Runtime 负责 QP 生命周期、资源分配与回收、Aperture 和 Slot Table 配置以及软件侧重传管理。GPU 通过 MMIO Write 直接向网卡提交轻量级 Doorbell，网卡通过 PCIe DMA 访问 GPU 显存和主机内存，从而降低正常通信过程对 CPU 代理的依赖
