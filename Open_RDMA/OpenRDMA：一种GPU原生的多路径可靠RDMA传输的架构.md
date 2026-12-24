@@ -98,13 +98,39 @@ CPU、运行时负责初始化，配置和异常恢复，在正常情况下不�
 OpenRDMA：GPU角度门铃进，标志出，发送端GPU通过doorbell提交通信请求。接受端GPU通过判断flag看数据能不能安全使用
 
 ![[Pasted image 20261224182418.png]]
-三层结构
+三层结构（HBM高速带宽内存）
 
-**Host/GPU 软件**
-OpenRDMA 软件层支持 CPU 和 GPU 双路径任务提交。CPU Driver 和 Runtime 负责 QP 生命周期、资源分配与回收、Aperture 和 Slot Table 配置以及软件侧重传管理。GPU 通过 MMIO Write 直接向网卡提交轻量级 Doorbell，网卡通过 PCIe DMA 访问 GPU 显存和主机内存，从而降低正常通信过程对 CPU 代理的依赖
+### 1.**Host/GPU 软件**
+OpenRDMA 软件层支持 CPU 和 GPU 双路径任务提交。CPU Driver 和 Runtime 负责 **QP 生命周期、资源分配与回收、Aperture 和 Slot Table 配置以及软件侧重传管理**。GPU **通过 MMIO Write 直接向网卡提交轻量级 Doorbell**，网卡通过 PCIe DMA 访问 GPU 显存和主机内存，从而降低正常通信过程对 CPU 代理的依赖
 
 主机端运行CPU和运行时
+
+
 Aperture 地址访问窗口  为设备映射出的一段可访问的地址空间
 CPU负责配置窗口，GPU通过串口提交门铃
-CPU为GPU建立的地址映射，这个地址是网卡的设备地址
+**CPU为GPU建立的地址映射，这个地址是网卡的设备地址**
 ![[Pasted image 20261224211336.png|356]]
+Slot table槽位表一般放置一些静态信息组成的通信上下文，网卡可以根据GPU提供的少量信息回复完整请求，对端，目的地址，访问权限
+
+GPU端运行GPU内核和通信运行时
+GPU需要通信时，通过MMIO向网卡写入门铃，触发相应的通信操作
+MMIO将设备的寄存器或者控制区域映射到处理器能够访问的地址空间
+
+Host 和 GPU 分别拥有独立的物理内存，主机内存和GPU显存
+
+
+### 2.**多路径可靠传输引擎**
+三个模块：Tx发送路径，Rx接收路径，重传逻辑
+
+**发送路径**
+发送路径首先通过**工作提交处理器**解析 Doorbell、查询 Slot Table 并构造完整 WQE，为数据包分配 PSN，同时向 WQE Record 登记发送任务。拥塞控制模块统一协调首次发送和重传请求，Tx Data Fetch 通过 PCIe DMA Read 获取有效载荷，Assembly Unit 完成协议封装，最后由多路径发送调度器基于 EV 映射表选择 SRv6 路径和本地输出通道，实现同一个 QP 的逐包多路径传输
+
+**接收路径**
+接收路径通过 Packet Buffer 缓存来自多个网络通道的数据包，Packet Parser 提取协议头、有效载荷及 ECN 信息。RQ Bitmap Manager 合并多通道的接收状态，记录 PSN 并生成可靠性反馈；DMA Placement 将数据写入 GPU 显存；Ordered Queue Manager 在同一个 QP 内的相关前序写入满足完成条件后发布 Flag，保证 GPU 能够安全使用数据
+
+**重传逻辑**
+OpenRDMA 采用软硬件协同的重传机制。WQE Record 保存通信任务对应的 PSN 范围和 DMA 元数据，Scoreboard Bitmap 记录发送端数据包确认状态，两者常驻 FPGA。网卡负责处理确认反馈并生成重传状态报告，CPU 默认负责丢包判断、重传请求构造和超时管理。当 FPGA 资源充足时，可以将相关恢复决策进一步卸载到硬件，以减少 PCIe 往返和软件调度延迟
+
+
+### 3.FTile 网络传输层
+FTile 网络传输层是 OpenRDMA 与外部以太网之间的物理接口，由四个独立的 100GE 硬件通道组成，通过多路径发送调度器统一分配数据包，实现理论上 400 Gb/s 的聚合物理网络带宽
