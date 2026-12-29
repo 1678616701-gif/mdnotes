@@ -3,3 +3,23 @@
 零拷贝：网卡直接读取发送端应用程序的内存，将数据写入接收端的内存区域，仍需通过DMA转运数据
 内核旁路：直接在用户态提交通信请求，还有查询状态
 协议栈卸载：RNIC，将大量面向CPU软件线程的工作由RNIC承担。
+
+**三种基本通信操作**
+RDMA Write:发送端将数据写入远端的**指定**内存区域，有目的地址而且有权限
+流程：服务器a内存 -> RNIC ->  RNIC -> 服务器b内存
+![[Pasted image 20261229165108.png|528]]
+
+RDMA Read，读取远端的指定的内存数据
+流程 ：CPUa构造请求、请求交给RNICa发送给RNICb，RNICb DMA读取指定内存的数据，将数据发送给RNICa，DMA写入内存
+![[Pasted image 20261229165055.png|600]]
+
+Send/Receive：本地提交Send要发数据，接收端提交Receive并准备接受缓冲区
+![[Pasted image 20261229165042.png|600]]
+
+
+三种技术
+InfiniBand
+
+RoCE
+
+iWARP
