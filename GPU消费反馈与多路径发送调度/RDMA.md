@@ -37,9 +37,22 @@ Send/Receive：本地提交Send要发数据，接收端提交Receive并准备接
 面向高性能计算集群的高速互连的网络架构，原生支持RDMA，以及三种通信操作，低延迟，高带宽，低CPU开销
 独立设计物理层IB physical，链路层IB Link，网络层IB NetWoek，传输层IB Transport架构
 专门的硬件 IB网卡（HCA），IB switch，Subnet Manager子网管理器（软件）
+核心机制：基于Credit的链路流量控制
 
-RoCE
+**RoCE**
+在以太网上实现RDMA的协议方案，保留了IB的上层传输机制，替换底层的网络
+![[Pasted image 20261230145203.png|447]]
+RoCEv1没有使用tcp，UDP和IP协议封装，RDMA报文只能在二层路由器上转发（MAC地址）
 
-iWARP
+RoCEv2可以通过三层IP路由器转发
+使用了UDP，实现可靠传输靠上层的IB传输协议
+IB传输协议负责PSN，ACK，NCK，超时检测，丢包重传
+
+
+**iWARP**
+建立在TCP/IP实现在RDMA的协议体系
+TCP提供的可靠传输能力，通过 DDP、RDMAP 等协议支持直接数据放置和远程内存访问
+TCP 协议处理可以由支持相应功能的网卡进行卸载
+
 
 
