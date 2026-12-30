@@ -5,7 +5,7 @@
 
 四种额外的开销
 1.数据拷贝开销
-2.用户态和内核态切换开销
+2.用户态和内核态切换开销，send（），recv（）
 3.CPU协议处理开销
 4.CPU处理压力越来越大
 
@@ -32,8 +32,11 @@ Send/Receive：本地提交Send要发数据，接收端提交Receive并准备接
 ![[Pasted image 20261229165042.png|600]]
 
 
-三种技术
-InfiniBand
+三种技术路线
+**InfiniBand**
+面向高性能计算集群的高速互连的网络架构，原生支持RDMA，以及三种通信操作，低延迟，高带宽，低CPU开销
+独立设计物理层IB physical，链路层IB Link，网络层IB NetWoek，传输层IB Transport架构
+专门的硬件 IB网卡（HCA），IB switch，Subnet Manager子网管理器（软件）
 
 RoCE
 
