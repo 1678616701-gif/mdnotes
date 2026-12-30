@@ -32,7 +32,9 @@ Send/Receive：本地提交Send要发数据，接收端提交Receive并准备接
 ![[Pasted image 20261229165042.png|600]]
 
 
-三种技术路线
+
+
+## RDMA三种技术路线
 **InfiniBand**
 面向高性能计算集群的高速互连的网络架构，原生支持RDMA，以及三种通信操作，低延迟，高带宽，低CPU开销
 独立设计物理层IB physical，链路层IB Link，网络层IB NetWoek，传输层IB Transport架构
@@ -49,10 +51,12 @@ RoCEv2可以通过三层IP路由器转发
 IB传输协议负责PSN，ACK，NCK，超时检测，丢包重传
 
 
-**iWARP**
+**iWARP** 互联网广域RDMA协议
 建立在TCP/IP实现在RDMA的协议体系
 TCP提供的可靠传输能力，通过 DDP、RDMAP 等协议支持直接数据放置和远程内存访问
 TCP 协议处理可以由支持相应功能的网卡进行卸载
 
 
+## GPU消费反馈与多路径发送调度研究
 
+多路径传输的情况下，因为每条路径传输延迟和拥塞情况不一样，所以
